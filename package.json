@@ -11,9 +11,16 @@
     "coverage": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info",
     "watch": "node src/watch.js",
     "lint": "biome check",
-    "lint:fix": "biome check --write"
+    "lint:fix": "biome check --write",
+    "ci-lint": "biome ci && baseline check",
+    "production": "npm run build"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11"
+    "@biomejs/biome": "2.6.11",
+    "@limenet-ch/baseline": "^2.27.2"
+  },
+  "engines": {
+    "npm": "^12",
+    "node": "^24"
   }
 }

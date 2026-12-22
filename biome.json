@@ -12,7 +12,9 @@
       "configs/**",
       "*.js",
       "*.json",
-      "!package-lock.json"
+      "!package-lock.json",
+      "!metadata.json",
+      "!.baseline.json"
     ]
   },
   "formatter": {

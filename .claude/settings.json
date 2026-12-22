@@ -1,0 +1,29 @@
+{
+    "permissions": {
+        "allow": [
+            "Bash(npm info:*)",
+            "Bash(npm view:*)",
+            "Bash(npm ls:*)",
+            "Bash(npm outdated:*)",
+            "Skill(code-review)",
+            "Skill(code-review:*)",
+            "mcp__plugin_ai-architect-testing_playwright"
+        ],
+        "deny": [
+            "Read(./.env)"
+        ]
+    },
+    "hooks": {
+        "Stop": [
+            {
+                "matcher": "",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "npm run ci-lint"
+                    }
+                ]
+            }
+        ]
+    }
+}
