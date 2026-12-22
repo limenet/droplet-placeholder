@@ -7,7 +7,9 @@ const build = require('../src/build');
 function cleanOutput() {
   fs.readdirSync(build.directories.output)
     .filter((f) => f.endsWith('.html'))
-    .forEach((f) => fs.unlinkSync(path.join(build.directories.output, f)));
+    .forEach((f) => {
+      fs.unlinkSync(path.join(build.directories.output, f));
+    });
 }
 
 function countConfig() {

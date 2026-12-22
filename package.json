@@ -5,16 +5,15 @@
     "mustache": "^4.2.0",
     "water.css": "^2.1.1"
   },
-  "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
-  },
   "scripts": {
     "build": "node src/build.js",
     "test": "node --test",
     "coverage": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info",
     "watch": "node src/watch.js",
-    "lint": "eslint src/ test"
+    "lint": "biome check",
+    "lint:fix": "biome check --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11"
   }
 }
