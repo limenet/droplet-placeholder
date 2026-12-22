@@ -24,7 +24,7 @@ const htmlMinifyConfig = {
 
 function isCacheExpired(file) {
   return fs.existsSync(file)
-    ? new Date() - new Date(fs.statSync(file).ctime) > cacheLifetime
+    ? Date.now() - fs.statSync(file).ctimeMs > cacheLifetime
     : true;
 }
 
